@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "209018754718",
+    "project_id": "notepads-b72f4",
+    "storage_bucket": "notepads-b72f4.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:209018754718:android:e556aee6faf3a4775dcd8f",
+        "android_client_info": {
+          "package_name": "com.example.note_pad"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBdlvPOHskrt0A-dEFcwq9TbVNEU7bvcyc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
